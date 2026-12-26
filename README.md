@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # StudentSpace
 
 A responsive student registration app built with React, Express, and SQLite.
@@ -48,3 +49,6 @@ records matter.
 npm run lint
 npm run build
 ```
+=======
+# studentmanagement
+>>>>>>> ec0534084b75c72ca4c7d6969323159f9f67539e
